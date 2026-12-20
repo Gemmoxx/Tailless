@@ -3,6 +3,7 @@ dist/
 target/
 /app/src-tauri/gen/
 *.exe
+/download/
 
 # Privat oder nicht zum Veröffentlichen
 .claude/

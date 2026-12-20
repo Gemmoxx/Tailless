@@ -8,6 +8,13 @@ A better Endgame Gear software: an unofficial settings app for Windows for the O
 
 ![Sensitivity page](docs/sensitivity.png)
 
+## Download
+
+1. Get `Tailless-0.1.0-windows.zip` from the [releases page](https://github.com/Gemmoxx/Tailless/releases) and unpack it.
+2. Close the official Endgame Gear software, then start `Tailless.exe`. There is nothing to install.
+
+The app needs Windows 10 or 11 (64-bit) and the Microsoft Edge WebView2 Runtime, which is already part of Windows 11. The app is not signed, so Windows may show a warning at the first start. If you do not want to trust the file, you can build it yourself.
+
 ## What it does
 
 - DPI stages, polling rate, button assignment
