@@ -1,0 +1,13 @@
+node_modules/
+dist/
+target/
+/app/src-tauri/gen/
+*.exe
+
+# Privat oder nicht zum Veröffentlichen
+.claude/
+/Briefing*.md
+/FEATURES.md
+/entwurf/
+/sicherung/
+*.avif

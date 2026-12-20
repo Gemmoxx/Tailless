@@ -1,0 +1,48 @@
+{
+  "einstellungen": {
+    "aktiv": 0,
+    "angleSnapping": false,
+    "anzahl": 1,
+    "energiesparen": {
+      "an": true,
+      "minuten": 1
+    },
+    "filter": {
+      "links": 4,
+      "mitte": 8,
+      "rechts": 4,
+      "vor": 8,
+      "zurueck": 8
+    },
+    "gxLinks": "aus",
+    "gxRechts": "aus",
+    "ledAnheben": true,
+    "liftOff": 10,
+    "maxFps": false,
+    "motionSync": false,
+    "polling": "1000",
+    "rippleControl": false,
+    "slamclick": true,
+    "stufen": [
+      1600,
+      800,
+      1600,
+      3200
+    ],
+    "tasten": {
+      "dpi": "dpi:weiter",
+      "links": "maus:links",
+      "mitte": "maus:mitte",
+      "radHoch": "maus:radHoch",
+      "radRunter": "maus:radRunter",
+      "rechts": "maus:rechts",
+      "vor": "maus:vor",
+      "zurueck": "maus:zurueck"
+    },
+    "tiefschlaf": {
+      "an": true,
+      "minuten": 3
+    },
+    "winkel": 0
+  }
+}

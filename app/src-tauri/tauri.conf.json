@@ -1,0 +1,16 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Tailless",
+  "version": "0.1.0",
+  "identifier": "local.op1w-control",
+  "build": { "frontendDist": "../dist", "devUrl": "http://localhost:1420", "beforeBuildCommand": "npm run build" },
+  "app": {
+    "windows": [
+      { "title": "Tailless", "width": 1100, "height": 720, "minWidth": 1000, "minHeight": 680, "theme": "Dark", "backgroundColor": "#17191a" }
+    ],
+    "security": {
+      "csp": "default-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob:; connect-src 'self' ipc: http://ipc.localhost"
+    }
+  },
+  "bundle": { "active": true, "targets": "nsis", "publisher": "Tailless", "shortDescription": "Settings app for the OP1w 4k v2 mouse", "icon": ["icons/icon.ico", "icons/128x128.png"] }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "tailless",
+  "description": "A better Endgame Gear software. Not affiliated with Endgame Gear.",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 1420 --strictPort",
+    "tauri": "tauri",
+    "build": "tsc --noEmit && vite build",
+    "release": "node release.mjs",
+    "pruefe": "npm run build && node pruefung/oberflaeche.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@tauri-apps/api": "^2.13.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  }
+}
